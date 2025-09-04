@@ -1,6 +1,11 @@
 package com.xtysoft.common.constance;
 
-public enum BaseErrorCodeEnum {
+import lombok.Getter;
+import lombok.Setter;
+
+
+@Getter
+public enum BaseErrorCodeEnum implements IBaseErrorCodeEnum{
     SYSTEM_UNKNOW_ERROR(1001, "未知系统错误,请联系管理员"),
     USER_NOT_LOGIN(1101, "请先登录您的账户,再进行操作"),
     NO_DATA(1102, "没有相关数据"),
@@ -40,19 +45,4 @@ public enum BaseErrorCodeEnum {
         return this.errorCode;
     }
 
-    public int getErrorCode() {
-        return this.errorCode;
-    }
-
-    public void setErrorCode(int errorCode) {
-        this.errorCode = errorCode;
-    }
-
-    public String getMessage() {
-        return this.message;
-    }
-
-    public void setMessage(String message) {
-        this.message = message;
-    }
 }

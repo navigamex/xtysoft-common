@@ -1,6 +1,7 @@
 package com.xtysoft.common.common.exception;
 
 import com.xtysoft.common.constance.BaseErrorCodeEnum;
+import com.xtysoft.common.constance.IBaseErrorCodeEnum;
 
 public class BusinessException extends RuntimeException {
     private int errorCode;
@@ -9,7 +10,7 @@ public class BusinessException extends RuntimeException {
     public BusinessException(Object data) {
         this.data = data;
     }
-    public BusinessException(BaseErrorCodeEnum baseErrorCodeEnum) {
+    public BusinessException(IBaseErrorCodeEnum baseErrorCodeEnum) {
         super(baseErrorCodeEnum.getMessage());
         this.errorCode = baseErrorCodeEnum.getCode();
     }
