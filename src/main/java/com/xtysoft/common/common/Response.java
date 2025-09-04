@@ -1,6 +1,7 @@
 package com.xtysoft.common.common;//package com.peitao.com.zddkeyserver.common;
 
 
+import com.xtysoft.common.constance.IBaseErrorCodeEnum;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import com.xtysoft.common.constance.BaseErrorCodeEnum;
@@ -28,7 +29,7 @@ public class Response<T> {
         return this;
     }
 
-    public Response<T> error(BaseErrorCodeEnum err) {
+    public Response<T> error(IBaseErrorCodeEnum err) {
         this.setCode(err.getErrorCode());
         this.setMessage(err.getMessage());
         return this;

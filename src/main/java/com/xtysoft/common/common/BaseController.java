@@ -3,6 +3,7 @@ package com.xtysoft.common.common;
 import cn.dev33.satoken.stp.StpUtil;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.xtysoft.common.constance.IBaseErrorCodeEnum;
 import io.swagger.v3.oas.annotations.Hidden;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.util.StringUtils;
@@ -81,7 +82,7 @@ protected    <T>  Response<T> success(T data) {
     return Response.success(data);
 }
 
-    protected void error(BaseErrorCodeEnum err) {
+    protected void error(IBaseErrorCodeEnum err) {
         throw new BusinessException(err);
     }
 

@@ -1,6 +1,7 @@
 package com.xtysoft.common.common;//package com.peitao.com.zddkeyserver.common;
 
 
+import com.xtysoft.common.constance.IBaseErrorCodeEnum;
 import lombok.Data;
 import com.xtysoft.common.constance.BaseErrorCodeEnum;
 
@@ -41,12 +42,12 @@ public class ServiceResult<T> {
         return this;
     }
 
-    public ServiceResult<T> error(BaseErrorCodeEnum errorCode) {
+    public ServiceResult<T> error(IBaseErrorCodeEnum errorCode) {
         this.code = errorCode.getErrorCode();
         return this;
     }
 
-    public ServiceResult<T> error(BaseErrorCodeEnum errorCode, T data) {
+    public ServiceResult<T> error(IBaseErrorCodeEnum errorCode, T data) {
         this.code = errorCode.getErrorCode();
         this.data = data;
         return this;

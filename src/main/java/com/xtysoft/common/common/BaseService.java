@@ -8,6 +8,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.xtysoft.common.constance.IBaseErrorCodeEnum;
 import io.netty.util.internal.StringUtil;
 import org.apache.ibatis.annotations.Param;
 import org.springframework.transaction.annotation.Transactional;
@@ -48,7 +49,7 @@ public abstract class BaseService<
     }
 
 
-    protected void error(BaseErrorCodeEnum err) {
+    protected void error(IBaseErrorCodeEnum err) {
         throw new BusinessException(err);
     }
 

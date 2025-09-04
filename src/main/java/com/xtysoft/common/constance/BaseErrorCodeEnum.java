@@ -12,7 +12,11 @@ public enum BaseErrorCodeEnum implements IBaseErrorCodeEnum{
     PARAM_ERROR(1103, "参数出错"),
 
 
-    SUCCESS(0, "成功");
+    SUCCESS(0, "成功"),
+
+
+    Placeholder(-9999999, "如果你想使用,自定义错误如this.error(Error.NOT_LOGIN), 直接复制本文件到你的相应目录. 添加相应的枚举即可. "),
+    Placeholder2(-9999999, "If you wish to utilize the custom error handling such as this.error(Error.NOT_LOGIN), simply copy this file to your corresponding directory and add the appropriate enumeration.");
 
     private int errorCode;
     private String message;
